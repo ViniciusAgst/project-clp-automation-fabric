@@ -1,3 +1,8 @@
+![Ladder](https://img.shields.io/badge/Logic-Ladder%20(LAD)-blue)
+![TIA Portal](https://img.shields.io/badge/Siemens-TIA%20Portal-0099cc)
+![Factory IO](https://img.shields.io/badge/Simulation-Factory%20I%2FO-orange)
+![PLC S7](https://img.shields.io/badge/PLC-S7--1200-yellow)
+
 # 🏭 Automação de Planta Industrial – Factory I/O + TIA Portal
 
 Este projeto implementa a automação completa de uma planta industrial modelada no **Factory I/O**, utilizando **TIA Portal (Siemens S7-1200)** e lógica Ladder.  
