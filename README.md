@@ -14,7 +14,8 @@ O objetivo é demonstrar um sistema industrial funcional com controle, supervis�
 - **Comunicação OPC/Direct I/O**
 - **Git / GitHub**
 
----
+
+<img width="1462" height="802" alt="image" src="https://github.com/user-attachments/assets/26643e47-7456-4935-a1f8-cce33abb8ba5" />
 
 ## 🧠 Funcionalidades Implementadas
 
